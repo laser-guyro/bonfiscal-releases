@@ -2,16 +2,16 @@
   "product": "BonFiscal",
   "rings": {
     "stable": {
-      "version": "1.9.1",
-      "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.1/DigirayFiscalSetup-1.9.1.exe",
-      "sha256": "eb9e12cacd48c6d88008f6f0a4cec221e01292e004f21ca4e7e4ff3be221dd3c",
-      "size": 51113248,
-      "notes": "Driverul USB Tremol in kit, ca rezerva (bifa la instalare)",
+      "version": "1.9.2",
+      "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.2/DigirayFiscalSetup-1.9.2.exe",
+      "sha256": "6bd806ab80f6bcd2c61aa6e236290b4ec3ad90dfc643d3b53debfc4dfcc166b2",
+      "size": 51130858,
+      "notes": "Textul bifei pentru driverul USB Tremol pe un singur rand",
       "conta": {
-        "version": "1.9.1",
-        "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.1/DigirayFiscalContabilitateSetup-1.9.1.exe",
-        "sha256": "8c17d48b0e04a9d2189468fdab273bfd4030b506b36ec2fdcb23fe6de0c2b63e",
-        "size": 46715894
+        "version": "1.9.2",
+        "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.2/DigirayFiscalContabilitateSetup-1.9.2.exe",
+        "sha256": "59592e37d958441d70829d4366afb02cf91098d8a3e3300f01147126650b86c2",
+        "size": 46716973
       }
     },
     "pilot": {
