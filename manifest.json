@@ -15,16 +15,16 @@
       }
     },
     "pilot": {
-      "version": "1.8.0",
-      "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.8.0/DigirayFiscalSetup-1.8.0.exe",
-      "sha256": "6fdbab86fb19e307edc735532565369a92988d2073f9c79345b6e7abb9b6ae9e",
-      "size": 44868149,
-      "notes": "Contabilele pot modifica facturile din programul lor; centrul aplica singur modificarea",
+      "version": "1.9.0",
+      "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.0/DigirayFiscalSetup-1.9.0.exe",
+      "sha256": "f13a18ae99ae1602aed4238c66b7aa4224db4c066650d9a01f28d70be83ad6a7",
+      "size": 44871957,
+      "notes": "Bon manual din fereastra cand Okavango nu poate trimite bonul (fara internet)",
       "conta": {
-        "version": "1.8.0",
-        "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.8.0/DigirayFiscalContabilitateSetup-1.8.0.exe",
-        "sha256": "110b399cf2f39688de366802539a5cc51122a7dc2b2c57f8009c2f7d125ad473",
-        "size": 46713777
+        "version": "1.9.0",
+        "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.0/DigirayFiscalContabilitateSetup-1.9.0.exe",
+        "sha256": "675563058f02b771db0ea3384d0338d967b74a28ee1d467cca8fa6296eb751f0",
+        "size": 46716628
       }
     }
   }
