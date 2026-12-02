@@ -2,16 +2,16 @@
   "product": "BonFiscal",
   "rings": {
     "stable": {
-      "version": "1.9.0",
-      "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.0/DigirayFiscalSetup-1.9.0.exe",
-      "sha256": "f13a18ae99ae1602aed4238c66b7aa4224db4c066650d9a01f28d70be83ad6a7",
-      "size": 44871957,
-      "notes": "Bon manual din fereastra cand Okavango nu poate trimite bonul (fara internet)",
+      "version": "1.9.1",
+      "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.1/DigirayFiscalSetup-1.9.1.exe",
+      "sha256": "eb9e12cacd48c6d88008f6f0a4cec221e01292e004f21ca4e7e4ff3be221dd3c",
+      "size": 51113248,
+      "notes": "Driverul USB Tremol in kit, ca rezerva (bifa la instalare)",
       "conta": {
-        "version": "1.9.0",
-        "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.0/DigirayFiscalContabilitateSetup-1.9.0.exe",
-        "sha256": "675563058f02b771db0ea3384d0338d967b74a28ee1d467cca8fa6296eb751f0",
-        "size": 46716628
+        "version": "1.9.1",
+        "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.1/DigirayFiscalContabilitateSetup-1.9.1.exe",
+        "sha256": "8c17d48b0e04a9d2189468fdab273bfd4030b506b36ec2fdcb23fe6de0c2b63e",
+        "size": 46715894
       }
     },
     "pilot": {
