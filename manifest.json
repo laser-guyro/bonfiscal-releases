@@ -2,16 +2,16 @@
   "product": "BonFiscal",
   "rings": {
     "stable": {
-      "version": "1.9.3",
-      "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.3/DigirayFiscalSetup-1.9.3.exe",
-      "sha256": "9c0b98ce435b4ffc4a0a67a865140384a9693157f7e1a537c57ebd6e8e71f434",
-      "size": 51123678,
-      "notes": "1.9.3: Bon manual - reducere pe tot bonul, in lei sau procent, scazuta din preturi ca la Okavango",
+      "version": "1.9.4",
+      "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.4/DigirayFiscalSetup-1.9.4.exe",
+      "sha256": "6c4f09d46938ec134759e9a9e13a9a7d8477fc037768f9f38f05fd842a029ce2",
+      "size": 51116139,
+      "notes": "1.9.4: fereastra nu mai ramane la o versiune veche dupa actualizarea automata",
       "conta": {
-        "version": "1.9.3",
-        "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.3/DigirayFiscalContabilitateSetup-1.9.3.exe",
-        "sha256": "7fe6beba9aa19fe218a593b3f58c2857d13492f32b8ee0a8a6743f83f752dd05",
-        "size": 46718670
+        "version": "1.9.4",
+        "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.4/DigirayFiscalContabilitateSetup-1.9.4.exe",
+        "sha256": "2971f3589508b4ee3243ceb5bc330f07c0d3780ea71c97afdbecad802a46cc73",
+        "size": 46719171
       }
     },
     "pilot": {
