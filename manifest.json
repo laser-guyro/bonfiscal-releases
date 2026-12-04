@@ -2,16 +2,16 @@
   "product": "BonFiscal",
   "rings": {
     "stable": {
-      "version": "1.9.4",
-      "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.4/DigirayFiscalSetup-1.9.4.exe",
-      "sha256": "6c4f09d46938ec134759e9a9e13a9a7d8477fc037768f9f38f05fd842a029ce2",
-      "size": 51116139,
-      "notes": "1.9.4: fereastra nu mai ramane la o versiune veche dupa actualizarea automata",
+      "version": "1.9.5",
+      "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.5/DigirayFiscalSetup-1.9.5.exe",
+      "sha256": "495bd888cb193df03291add4fd78f09afbed682832039d9dfc3ebc137bfeacb8",
+      "size": 51109269,
+      "notes": "1.9.5: buton Raport lunar (raportul memoriei fiscale pe o luna, scurt sau detaliat)",
       "conta": {
-        "version": "1.9.4",
-        "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.4/DigirayFiscalContabilitateSetup-1.9.4.exe",
-        "sha256": "2971f3589508b4ee3243ceb5bc330f07c0d3780ea71c97afdbecad802a46cc73",
-        "size": 46719171
+        "version": "1.9.5",
+        "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.5/DigirayFiscalContabilitateSetup-1.9.5.exe",
+        "sha256": "a2782effb98130315827f51f3dad7ef7694f73f6a55e1c559d1072cd46c7d9a0",
+        "size": 46719439
       }
     },
     "pilot": {
