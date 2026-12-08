@@ -2,16 +2,16 @@
   "product": "BonFiscal",
   "rings": {
     "stable": {
-      "version": "1.9.5",
-      "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.5/DigirayFiscalSetup-1.9.5.exe",
-      "sha256": "495bd888cb193df03291add4fd78f09afbed682832039d9dfc3ebc137bfeacb8",
-      "size": 51109269,
-      "notes": "1.9.5: buton Raport lunar (raportul memoriei fiscale pe o luna, scurt sau detaliat)",
+      "version": "1.9.7",
+      "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.7/DigirayFiscalSetup-1.9.7.exe",
+      "sha256": "a4b95c486833be80d85054b789669188b543438604096870095b346c76cec3ad",
+      "size": 51135311,
+      "notes": "Fara lag la tragerea ferestrei in tema de Craciun",
       "conta": {
-        "version": "1.9.5",
-        "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.5/DigirayFiscalContabilitateSetup-1.9.5.exe",
-        "sha256": "a2782effb98130315827f51f3dad7ef7694f73f6a55e1c559d1072cd46c7d9a0",
-        "size": 46719439
+        "version": "1.9.7",
+        "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.7/DigirayFiscalContabilitateSetup-1.9.7.exe",
+        "sha256": "f13697f98c932db17fab42075640e5f2b44c80236c40a99fbd2878ec506e167f",
+        "size": 46725725
       }
     },
     "pilot": {
