@@ -15,16 +15,16 @@
       }
     },
     "pilot": {
-      "version": "1.9.0",
-      "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.0/DigirayFiscalSetup-1.9.0.exe",
-      "sha256": "f13a18ae99ae1602aed4238c66b7aa4224db4c066650d9a01f28d70be83ad6a7",
-      "size": 44871957,
-      "notes": "Bon manual din fereastra cand Okavango nu poate trimite bonul (fara internet)",
+      "version": "1.9.6",
+      "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.6/DigirayFiscalSetup-1.9.6.exe",
+      "sha256": "8fed7ea92ed3d33e9fa73a40e9090a17cfc2e11095507ea6b717434682512b63",
+      "size": 51143810,
+      "notes": "Buton luminos/intunecat in antet si tema de Craciun (1 dec - 7 ian)",
       "conta": {
-        "version": "1.9.0",
-        "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.0/DigirayFiscalContabilitateSetup-1.9.0.exe",
-        "sha256": "675563058f02b771db0ea3384d0338d967b74a28ee1d467cca8fa6296eb751f0",
-        "size": 46716628
+        "version": "1.9.6",
+        "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.6/DigirayFiscalContabilitateSetup-1.9.6.exe",
+        "sha256": "4176444bdc9033b01c1f6757920a9c5f7d0a4000675055f2f7721a7f204fe74c",
+        "size": 46720918
       }
     }
   }
