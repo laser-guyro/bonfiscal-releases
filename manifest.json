@@ -15,16 +15,16 @@
       }
     },
     "pilot": {
-      "version": "1.9.7",
-      "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.7/DigirayFiscalSetup-1.9.7.exe",
-      "sha256": "a4b95c486833be80d85054b789669188b543438604096870095b346c76cec3ad",
-      "size": 51135311,
-      "notes": "Fara lag la tragerea ferestrei in tema de Craciun",
+      "version": "1.9.8",
+      "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.8/DigirayFiscalSetup-1.9.8.exe",
+      "sha256": "e7ccca9c6f114417db32dfa2987b6cf6feec2a86ab7620c012bc2ea667e50950",
+      "size": 51145631,
+      "notes": "Zona siglei nu mai devine alba dupa minimizare (tema de Craciun)",
       "conta": {
-        "version": "1.9.7",
-        "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.7/DigirayFiscalContabilitateSetup-1.9.7.exe",
-        "sha256": "f13697f98c932db17fab42075640e5f2b44c80236c40a99fbd2878ec506e167f",
-        "size": 46725725
+        "version": "1.9.8",
+        "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.8/DigirayFiscalContabilitateSetup-1.9.8.exe",
+        "sha256": "2600f8ba25ac37011aaed530cce8405a973187315a88dfc21b8a036edd442d0e",
+        "size": 46721846
       }
     }
   }
