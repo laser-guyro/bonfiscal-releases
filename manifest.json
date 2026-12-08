@@ -15,16 +15,16 @@
       }
     },
     "pilot": {
-      "version": "1.9.6",
-      "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.6/DigirayFiscalSetup-1.9.6.exe",
-      "sha256": "8fed7ea92ed3d33e9fa73a40e9090a17cfc2e11095507ea6b717434682512b63",
-      "size": 51143810,
-      "notes": "Buton luminos/intunecat in antet si tema de Craciun (1 dec - 7 ian)",
+      "version": "1.9.7",
+      "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.7/DigirayFiscalSetup-1.9.7.exe",
+      "sha256": "a4b95c486833be80d85054b789669188b543438604096870095b346c76cec3ad",
+      "size": 51135311,
+      "notes": "Fara lag la tragerea ferestrei in tema de Craciun",
       "conta": {
-        "version": "1.9.6",
-        "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.6/DigirayFiscalContabilitateSetup-1.9.6.exe",
-        "sha256": "4176444bdc9033b01c1f6757920a9c5f7d0a4000675055f2f7721a7f204fe74c",
-        "size": 46720918
+        "version": "1.9.7",
+        "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.7/DigirayFiscalContabilitateSetup-1.9.7.exe",
+        "sha256": "f13697f98c932db17fab42075640e5f2b44c80236c40a99fbd2878ec506e167f",
+        "size": 46725725
       }
     }
   }
