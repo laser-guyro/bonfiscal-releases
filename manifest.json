@@ -2,16 +2,16 @@
   "product": "BonFiscal",
   "rings": {
     "stable": {
-      "version": "1.9.8",
-      "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.8/DigirayFiscalSetup-1.9.8.exe",
-      "sha256": "e7ccca9c6f114417db32dfa2987b6cf6feec2a86ab7620c012bc2ea667e50950",
-      "size": 51145631,
-      "notes": "Zona siglei nu mai devine alba dupa minimizare (tema de Craciun)",
+      "version": "1.9.9",
+      "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.9/DigirayFiscalSetup-1.9.9.exe",
+      "sha256": "7e87fa1480c79cc16cf13b0f1e0ef17caea21ed40e52d622b78ac7dd5bc3f721",
+      "size": 51151684,
+      "notes": "1.9.9: Bon manual - reducere pe fiecare serviciu (sub serviciu), in lei sau procent",
       "conta": {
-        "version": "1.9.8",
-        "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.8/DigirayFiscalContabilitateSetup-1.9.8.exe",
-        "sha256": "2600f8ba25ac37011aaed530cce8405a973187315a88dfc21b8a036edd442d0e",
-        "size": 46721846
+        "version": "1.9.9",
+        "url": "https://github.com/laser-guyro/bonfiscal-releases/releases/download/v1.9.9/DigirayFiscalContabilitateSetup-1.9.9.exe",
+        "sha256": "152340a76c6fb5845fb8684acbc7a341ce438f8d849b005f1c409fed548416b2",
+        "size": 46720845
       }
     },
     "pilot": {
